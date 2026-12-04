@@ -15,15 +15,23 @@ A real-time Computer Vision and Deep Learning system that predicts human **Age G
 - **Age Classes (9):** `0-2`, `3-9`, `10-19`, `20-29`, `30-39`, `40-49`, `50-59`, `60-69`, `70+`
 - **Gender Classes (2):** `Male`, `Female`
 
-## Tech Stack
-- **Deep Learning:** TensorFlow, Keras
-- **Computer Vision:** OpenCV, Pillow, NumPy
-- **Evaluation & Explainability:** Scikit-Learn, Matplotlib, Seaborn, Grad-CAM
-- **Deployment & UI:** Gradio, Git LFS
+## Results & Visual Analysis
 
-## Datasets
-- **FairFace:** [joojs/fairface](https://github.com/joojs/fairface) (Training & Validation)
-- **UTKFace:** [UTKFace Dataset](https://www.kaggle.com/datasets/jangedoo/utkface-new) (Unseen Cross-Dataset Evaluation)
+### Training & Validation Curves
+![Training and Validation Curves](assets/graph.png)
 
-## Author
-- **Ahmed SB**
+### Confusion Matrix (FairFace Validation)
+![FairFace Validation Confusion Matrix](assets/confusion_matrix.png)
+
+### Cross-Dataset Confusion Matrix (Unseen UTKFace)
+![Unseen UTKFace Confusion Matrix](assets/confusion_matrix_unseen.png)
+
+### Model Explainability (Grad-CAM Heatmaps)
+![Grad-CAM Heatmaps](assets/heatmap.png)
+
+## Run Locally
+```bash
+git clone [https://github.com/ahmedsbutt1/humans-age-and-gender-detector.git](https://github.com/ahmedsbutt1/humans-age-and-gender-detector.git)
+cd humans-age-and-gender-detector
+pip install -r requirements.txt
+python app.py
